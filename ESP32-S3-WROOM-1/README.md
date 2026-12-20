@@ -18,6 +18,30 @@ https://74th.booth.pm/items/4179263
 - MicroUSB ではなく USB Type-C で使いたいから。
 - USB シリアル変換 IC が別になっている方が、ボード単体で使う時に消費電力が下がるから。
 
+## v1.4.1
+
+Boothにて未発売、74thの個人検証用リビジョンです
+
+### 変更点
+
+- シルク上のBOOT、RSTの表記を修正
+
+## v1.4.0
+
+Boothにて未発売、74thの個人検証用リビジョンです
+
+- semantics 回路図 [pdf](ESP32-S3-WROOM-1-v1.4.0-semantics.pdf) [kicanvas](https://kicanvas.org/?github=https%3A%2F%2Fgithub.com%2F74th%2Fesp32-dev-boards%2Fblob%2Fesp32-s3-devboard%2Fv1.4.0%2FESP32-S3-WROOM-1%2FESP32-S3-WROOM-1.kicad_sch)
+- PCB [kicanvas](https://kicanvas.org/?github=https%3A%2F%2Fgithub.com%2F74th%2Fesp32-dev-boards%2Fblob%2Fesp32-s3-devboard%2Fv1.4.0%2FESP32-S3-WROOM-1%2FESP32-S3-WROOM-1.kicad_pcb)
+
+### 変更点
+
+- 3V3電源を LDO から DC-DC コンバータ (MT2492) に変更
+- 電源保護ICを CH213K に変更
+
+## Errata
+
+- シルク上のBOOT、RSTの表記が逆になっている
+
 ## v1.3.0
 
 Boothにて未発売、74thの個人検証用リビジョンです
@@ -30,6 +54,10 @@ Boothにて未発売、74thの個人検証用リビジョンです
 - 電源保護ICを CH213E に変更
 - 出力ピンから、USB D+/- (GPIO19, 20) を削除
 - 出力ピンから、GPIO 35, 36, 37 を削除（後から考えると意味なかった）
+
+## Errata
+
+- シルク上のBOOT、RSTの表記が逆になっている
 
 ## v1.2.0
 
