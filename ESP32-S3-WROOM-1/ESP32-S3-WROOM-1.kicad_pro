@@ -263,7 +263,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "1.3.0"
+      "sch_revision": "1.4.0"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -562,7 +562,16 @@
     },
     "net_colors": {},
     "netclass_assignments": {
-      "Net-(U2-VI)": [
+      "Net-(U2-BS)": [
+        "Power"
+      ],
+      "Net-(U2-FB)": [
+        "Power"
+      ],
+      "Net-(U2-SW)": [
+        "Power"
+      ],
+      "Net-(U2-VIN)": [
         "Power"
       ]
     },
@@ -749,7 +758,7 @@
         "uuid": "1f0126c3-e865-4b7c-bf68-4d53d0d38c5a"
       }
     ],
-    "used_designators": "#PWR28-29,R5-6",
+    "used_designators": "#PWR28-32,C2,C6-7,L1,R5-9,U2",
     "variants": []
   },
   "sheets": [
