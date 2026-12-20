@@ -18,6 +18,19 @@ https://74th.booth.pm/items/4179263
 - MicroUSB ではなく USB Type-C で使いたいから。
 - USB シリアル変換 IC が別になっている方が、ボード単体で使う時に消費電力が下がるから。
 
+## v1.3.0
+
+Boothにて未発売、74thの個人検証用リビジョンです
+
+- semantics 回路図 [pdf](ESP32-S3-WROOM-1-v1.3.0-semantics.pdf) [kicanvas](https://kicanvas.org/?github=https%3A%2F%2Fgithub.com%2F74th%2Fesp32-dev-boards%2Fblob%2Fesp32-s3-devboard%2Fv1.3.0%2FESP32-S3-WROOM-1%2FESP32-S3-WROOM-1.kicad_sch)
+- PCB [kicanvas](https://kicanvas.org/?github=https%3A%2F%2Fgithub.com%2F74th%2Fesp32-dev-boards%2Fblob%2Fesp32-s3-devboard%2Fv1.3.0%2FESP32-S3-WROOM-1%2FESP32-S3-WROOM-1.kicad_pcb)
+
+### 変更点
+
+- 電源保護ICを CH213E に変更
+- 出力ピンから、USB D+/- (GPIO19, 20) を削除
+- 出力ピンから、GPIO 35, 36, 37 を削除（後から考えると意味なかった）
+
 ## v1.2.0
 
 ピンヘッダのアサインは ESP32-S3-DevKitC v1.1 互換のため、こちらを確認下さい。

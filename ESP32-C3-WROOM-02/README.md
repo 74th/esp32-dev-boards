@@ -15,9 +15,25 @@ https://74th.booth.pm/items/4378573
 
 - ESP8684-WROOM-02C
 
+## v1.3.0
+
+Boothにて未発売、74thの個人検証用リビジョンです
+
+### ドキュメント
+
+- 回路図 [PDF](esp32c3devboard-1.3.0-semantics.pdf) [kicanvas](https://kicanvas.org/?github=https%3A%2F%2Fgithub.com%2F74th%2Fesp32-dev-boards%2Fblob%2Fesp3s-c3-devboard%2Fv1.3.0%2FESP32-C3-WROOM-02%2FESP32-C3-WROOM-02.kicad_sch)
+- PCB [kicanvas](https://kicanvas.org/?github=https%3A%2F%2Fgithub.com%2F74th%2Fesp32-dev-boards%2Fblob%2Fesp3s-c3-devboard%2Fv1.3.0%2FESP32-C3-WROOM-02%2FESP32-C3-WROOM-02.kicad_pcb)
+
+### 変更点
+
 ## v1.2.1
 
-こちらのバージョンは発売していません。
+Boothにて未発売、74thの個人検証用リビジョンです
+
+### ドキュメント
+
+- 回路図 [PDF](esp32c3devboard-1.2.1-semantics.pdf) [kicanvas](https://kicanvas.org/?github=https%3A%2F%2Fgithub.com%2F74th%2Fesp32-dev-boards%2Fblob%2Fesp3s-c3-devboard%2Fv1.2.1%2FESP32-C3-WROOM-02%2FESP32-C3-WROOM-02.kicad_sch)
+- PCB [kicanvas](https://kicanvas.org/?github=https%3A%2F%2Fgithub.com%2F74th%2Fesp32-dev-boards%2Fblob%2Fesp3s-c3-devboard%2Fv1.2.1%2FESP32-C3-WROOM-02%2FESP32-C3-WROOM-02.kicad_pcb)
 
 ### 変更点
 
